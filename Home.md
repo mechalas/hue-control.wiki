@@ -10,6 +10,6 @@ This project is in active development. Expect this information to be incomplete,
 ## Work in progress
 
 * General philosophy
-* To do (fixing broken things, refactoring existing things)
+* [To do](To-Do) (fixing broken things, refactoring existing things)
 * Future plans
 
