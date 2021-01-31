@@ -1,4 +1,4 @@
-There's a bunch of stuff that needs to be refactored or outright redesigned. Most of it comes from issues that arise during active development, but others are due to philosophical change on how the app should work, or outright bad or wrong decisions earlier in development.
+There's a bunch of stuff that needs to be refactored or outright redesigned. Most of it comes from issues that arise during active development, but others are due to philosophical changes about how the app should work, or outright bad decisions made earlier in development.
 
 # Things that need to be fixed
 
