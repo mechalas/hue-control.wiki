@@ -41,3 +41,9 @@ It is not uncommon to want to replace a bulb, either because it fails or because
 1. Find the new bulb by serial number and add it to the bridge
 1. Apply the old bulb's assignments to the new bulb
 1. Delete the old bulb from the bridge
+
+## Luminaire Support
+
+Right now there is no support for multi-light objects (Luminaires). A HueLuminaire object is probably needed, with each object holding one or more HueLight objects.
+
+Because I don't own any of these devices, I am unable to experiment with them.
