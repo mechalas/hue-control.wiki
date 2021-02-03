@@ -10,16 +10,11 @@ This mostly plagues the HueColor and HueColorPoint child objects, and the color 
 
 The API and huemgr were designed with multiple bridges in mind, but neither implementation is currently presenting multiple bridges in a seamless fashion. At the API level, rather than make the user application track each bridge, there should be a parent object (e.g. HueSystem) that stores multiple bridges and caches lights, sensors, etc. and presents those to the application layer. The application can then operate on the objects directly, and the underlying code would know which bridge to call to get it done.
 
-## HueLight objects
+## Object parsing 
 
-Currently, every light device is a generic HueLight object, and the object keeps track of its own capabilities. HueLight is also responsible for parsing the incoming JSON structure or data dictionary. Instead of doing it like this, each light class should have its own object that inherits from HueLight. e.g.,
+HueLight, Hue Group, HueScene, etc. should have a static method to parse the incoming JSON (or dictionary), and create and return the appropriate child object. Currently these do an init, then call a method to load the object data, and that is not the way most parsers do business.
 
-* HueOnOffLight (e.g. Hue Outlet)
-* HueDimmableLight (e.g. Hue White Light)
-* HueColorTemperatureLight (e.g. Hue White with Ambiance)
-* HueColorLight (e.g. Hue White and Color Ambiance)
-
-HueLight should have a static method to parse the incoming JSON (or dictionary), and create and return the appropriate child object.
+*HueLight and HueGroup have been refactored to work this way.*
 
 # Future work
 
