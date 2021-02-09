@@ -1,4 +1,3 @@
-# HueLight
 
 Representing a controllable Philips Hue light or light-related object (e.g. the Hue Smart Switch).
 
