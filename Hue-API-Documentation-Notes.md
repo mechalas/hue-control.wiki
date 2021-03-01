@@ -2,7 +2,7 @@ A list of issues, errors, and notes about the Hue API documentation.
 
 # Scenes
 
-## Create Scene (/api/<username>/scenes)
+## Create Scene (/api/*username*/scenes)
 
 ### Errors
 
