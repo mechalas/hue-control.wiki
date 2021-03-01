@@ -10,21 +10,11 @@ This mostly plagues the HueColor and HueColorPoint child objects, and the color 
 
 The API and huemgr were designed with multiple bridges in mind, but neither implementation is currently presenting multiple bridges in a seamless fashion. At the API level, rather than make the user application track each bridge, there should be a parent object (e.g. HueSystem) that stores multiple bridges and caches lights, sensors, etc. and presents those to the application layer. The application can then operate on the objects directly, and the underlying code would know which bridge to call to get it done.
 
-## Object parsing 
-
-HueLight, Hue Group, HueScene, etc. should have a static method to parse the incoming JSON (or dictionary), and create and return the appropriate child object. Currently these do an init, then call a method to load the object data, and that is not the way most parsers do business.
-
-*HueLight and HueGroup have been refactored to work this way.*
-
 # Future work
 
 ## Go by name, not just ID
 
 huemgr currently operates on object ID's, but names would be better, and would more seamlessly allow for cross-bridge operations. If the same name existed on multiple bridges, it should raise an exception. In such a case, the user would need to supply the destination bridge.
-
-## Object attributes
-
-Use `__setattr__` to intercept attempts to change an object's attributes. Read-only ones should be rejected. Read/write ones should translate to API calls to actually modify the object on the bridge.
 
 ## Lightbulb replacement
 
